@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escudo Jovem | Chamada</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header class="header-glass">
+        <div class="logo-container">
+            <img src="Escudo_jovem-removebg-preview.png" alt="Logo Escudo Jovem" class="logo">
+            <span class="logo-text">Escudo Jovem</span>
+        </div>
+        <nav>
+            <a href="index.html" class="nav-btn">🏠 Início</a>
+            <a href="chamada.html" class="nav-btn active">📊 Chamada</a>
+            <a href="observacoes.html" class="nav-btn">📝 Observações</a>
+        </nav>
+    </header>
+
+    <main class="chamada-container">
+        <h1 class="page-title">Controle de Chamada</h1>
+        
+        <div class="filtros-container">
+            <input type="text" id="search" placeholder="🔍 Pesquisar aluno..." class="search-input">
+            <select id="turma" class="select-input">
+                <option value="">Todas as turmas</option>
+                <option value="100">100</option>
+                <option value="101">101</option>
+                <option value="102">102</option>
+                <option value="103">103</option>
+                <option value="104">104</option>
+                <option value="105">105</option>
+            </select>
+        </div>
+
+        <div class="table-responsive">
+            <table id="attendance-table">
+                <thead>
+                    <tr>
+                        <th>Aluno</th>
+                        <th>Turma</th>
+                        <th>Status</th>
+                        <th>Entrada</th>
+                        <th>Presença</th>
+                    </tr>
+                </thead>
+                <tbody id="alunos-body">
+                </tbody>
+            </table>
+        </div>
+
+        <div class="actions">
+            <button id="marcar-todos" class="btn-primary">✓ Marcar Todos</button>
+            <button id="salvar-chamada" class="btn-accent">💾 Salvar Chamada</button>
+        </div>
+
+        <!-- Dashboard de Estatísticas -->
+        <section class="dashboard-section">
+            <div class="dashboard-cards">
+                <div class="card">
+                    <h3>📊 Estatísticas Escola Hoje</h3>
+                    <div class="stats">
+                        <span id="total-alunos">4</span>
+                        <span>Total Alunos</span>
+                        <span id="presencas">100%</span>
+                        <span>Presenças</span>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="progress-bar"></div>
+                    </div>
+                    <div class="progress-percent" id="progress-percent">100%</div>
+                </div>
+                <section class="turmas-section">
+                    <h3>📊 Estatísticas por Turma</h3>
+                    <div class="turmas-container" id="turmas-stats">
+                    
+                    <!-- Cards serão gerados dinamicamente -->
+    </div>
+</section>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
